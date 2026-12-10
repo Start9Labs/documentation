@@ -36,9 +36,9 @@ Configuring Firefox for Tor
                 :width: 60%
                 :alt: Firefox search screenshot
 
-        #. Check the option labeled ``Use System Proxy Settings`` *and* the box labeled ``Proxy DNS when using SOCKS v5``:
+        #. Check the option labeled ``Use System Proxy Settings``:
 
-            .. figure:: /_static/images/tor/firefox_proxy.png
+            .. figure:: /_static/images/tor/firefox_proxy_mac.png
                 :width: 60%
                 :alt: Firefox proxy settings screenshot
 
