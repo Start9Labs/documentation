@@ -62,7 +62,7 @@ Enable Tor System-wide
 
 .. tabs::
 
-    .. group-tab:: Sequoia (macOS 15)
+    .. group-tab:: Sequoia (macOS 15) and later
 
         #. Install Homebrew Apache (this will install a webserver independent of the to be deprecated Mac OS webserver)
 
@@ -80,7 +80,7 @@ Enable Tor System-wide
 
             .. code-block:: bash
 
-                curl https://start9.com/assets/proxy.pac --output /opt/homebrew/var/www/proxy.pac
+                curl https://start9.com/assets/proxy.pac --output "$(brew --prefix)/var/www/proxy.pac"
 
         #. Go to System Settings:
 
